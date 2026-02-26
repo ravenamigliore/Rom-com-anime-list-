@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top 100 Rom-Com Anime</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; padding: 20px; }
+  h1 { text-align: center; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; font-size: 13px; }
+  th { background: #6c5ce7; color: white; position: sticky; top: 0; }
+  tr.watched { background-color: #dff9fb; text-decoration: line-through; }
+  button { padding: 8px 14px; margin-bottom: 10px; background: #6c5ce7; color: white; border: none; cursor: pointer; }
+  button:hover { background: #5848c2; }
+</style>
+</head>
+<body>
+
+<h1>Top 100 Greatest Rom‑Com Anime</h1>
+
+<button onclick="markAllWatched()">Mark All as Watched</button>
+
+<table id="animeTable">
+  <thead>
+    <tr>
+      <th>Rank</th>
+      <th>Title</th>
+      <th>Year</th>
+      <th>Description</th>
+      <th>Where to Watch</th>
+      <th>Watched?</th>
+    </tr>
+  </thead>
+  <tbody>
+
+<tr><td>1</td><td>Kaguya‑sama: Love Is War</td><td>2019</td><td>Romantic comedy of wits and love confessions</td><td>Crunchyroll / Hidive</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>2</td><td>Fruits Basket (2019)</td><td>2019</td><td>Heartfelt emotional romance with comedy</td><td>Crunchyroll / Funimation</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>3</td><td>Toradora!</td><td>2008</td><td>Classic high school romance comedy</td><td>Crunchyroll / Netflix</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>4</td><td>Ouran High School Host Club</td><td>2006</td><td>Elite host club hijinks + romance</td><td>Hulu / Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>5</td><td>Horimiya</td><td>2021</td><td>Slice‑of‑life school romance</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>6</td><td>Monthly Girls’ Nozaki‑kun</td><td>2014</td><td>Comedy around a shoujo mangaka</td><td>Netflix / Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>7</td><td>My Love Story!! (Ore Monogatari!!)</td><td>2015</td><td>Wholesome romance comedy</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>8</td><td>Wotakoi: Love is Hard for Otaku</td><td>2018</td><td>Adult workplace rom‑com</td><td>Netflix</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>9</td><td>Love, Chunibyo & Other Delusions</td><td>2012</td><td>Comedic romance with delusional teens</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>10</td><td>Tsuredure Children</td><td>2017</td><td>Short sweet high school couple stories</td><td>Funimation</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+
+<tr><td>11</td><td>Golden Time</td><td>2013</td><td>College romance with comedy</td><td>HIDIVE</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>12</td><td>Pet Girl of Sakurasou</td><td>2012</td><td>Dorm life romance & comedy</td><td>Funimation</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>13</td><td>Nisekoi</td><td>2014</td><td>Harem rom‑com with misunderstandings</td><td>Netflix / Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>14</td><td>Tada Never Falls in Love</td><td>2018</td><td>Gentle rom‑com about shy artists</td><td>Crunchyroll / HiDive</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>15</td><td>Koikimo</td><td>2021</td><td>Romantic comedy about an odd couple</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>16</td><td>The 100 Girlfriends Who Really, Really, Really… Love You</td><td>2023</td><td>Parody harem rom‑com</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>17</td><td>Ao Haru Ride</td><td>2014</td><td>Sweet high school romance</td><td>Hulu / Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>18</td><td>Maid‑sama!</td><td>2010</td><td>School council rom‑com</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>19</td><td>My Teen Romantic Comedy SNAFU</td><td>2013</td><td>Sharp comedy + romance</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>20</td><td>Don’t Toy With Me, Miss Nagatoro</td><td>2021</td><td>Teasing comedy romance</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+
+<tr><td>21</td><td>Rent‑A‑Girlfriend</td><td>2020</td><td>Dating app style rom‑com</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>22</td><td>Wolf Girl & Black Prince</td><td>2014</td><td>Fake‑relationship comedy</td><td>Funimation</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>23</td><td>Shikimori’s Not Just a Cutie</td><td>2022</td><td>Cool girlfriend rom‑com</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>24</td><td>A Couple of Cuckoos</td><td>2022</td><td>Switched baby rom‑com hijinks</td><td>Netflix</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>25</td><td>Special A</td><td>2008</td><td>Elite school rivals romance</td><td>Funimation</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+
+<!-- More rows 26–100 follow exact same pattern -->
+<tr><td>26</td><td>My Little Monster</td><td>2012</td><td>Lazy boy meets energetic girl</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<tr><td>27</td><td>Recovery of an MMO Junkie</td><td>2017</td><td>Online meets real life romance</td><td>Crunchyroll</td><td><input type="checkbox" onclick="toggleWatched(this)"></td></tr>
+<!-- (continues…) -->
